@@ -33,22 +33,27 @@
 
 * As a logged in user, I want to log out with a log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a splash page.
       * So that I can easily log out to keep my information secure.
 
 
-## Tasks
+## Products
      
-* As an authorized user, in `/tasks`,  I can create a task and the task will be loaded onto the screen where I can view it with no major issues.  This will assist me in carrying out any projects or goals in my personal or business life. I can easily list out the tasks that I need to carry out.  In the `/tasks/:id` I can update or delete the tasks as needed.  After I mark the task as complete the task will disappear from my uncompleted task section and appear in a completed task section. This completed section can be viewed in `/tasks/completed`     
+* As an authorized OR unauthorized user, at `/:deptId/productId`,  I can browse the website for tools and supplies, view details of any item, and add any item to the cart. I can browse all departments and see what items are available for either a new construction project or repairs I need to make at home. Once complete with browsing and adding the needed items to my cart, I can view all items I have added to the cart with the "cart" button in the navigation bar and be redirected to at `/cart` where I can then purchase those items.    
 
-## Lists
+## Cart
 
-* As an authorized user I can create groups of tasks (called lists) at will (lists being optional for each task) in `all/lists`.  I can add an already created task to my new list via `all/lists/:listId/:id`. I will also be able to update the name of the list as well as delete a list (notes and tasks will also be deleted).
+* As an authorized OR unauthorized user, I can add any item to my shopping cart via a "Add to Cart" button displayed on each item. From any page on the application, I can view my cart and see all the items I have added by clicking the cart button, which will bring me to `/cart`. I can review the items I've added, click on them to see their details, update the quantity of each item, and remove items from the cart.
+  * The cart will also display the subtotal for the selected items as well and the grand total, which factors in sales tax.  
+  * An unauthorized user cannot checkout or complete the purchase of the items without signing up for an account first. 
+* As an authorized user, I will be able to purchase the items in my cart underneath the Grand Total display via a "Checkout" button. I will receive a confirmation of my purchase and be redirected back to the home page.
 
 ## Search
 
-* As an authorized user I can search all tasks using certain letters, words, or combination of words, letters, or any character. The grouping of tasks will change based on the search results in an easy to read manner.  The search arguments, in the search bar, will persist after the search is made, and I can update the character input as needed to modify, or fine tune the search.
+* As an authorized OR unauthorized user, I can search all products using certain letters, words, or combination of words, letters, or any character. The search bar will be at the top of the page in the navigation bar. The grouping of products will change based on the search results.  The search arguments, in the search bar, will persist after the search is made, and I can update the character input as needed to modify, or fine tune the search.
 
-## Notes
+## WishList
 
-* As the original author of my task I will be able to write notes about the task at will via the `all/lists/:listId/:id` url endpoint.  These notes will appear in an intuitive area of the screen called the task details window.  I will be able to delete any note that I have created.  
+* As an authorized user, there will be times I'm looking for specific items, but I find a different item that looks like I could use, but I'm not necessarily ready to purchase it at this moment. I will be able to save the item for purchasing later via an " Add to WishList" button that is displayed on each item.
+  * I can then click on the "Wishlist" in the navigation bar to view all items I've added to my wishlist. Within my wishlist, I can select and add any item to my cart, update the quantity, or delete items from my wishlist.
+  * The Wishlist feature will only be activated for signed in users/member. If I try to click on the "Wishlist" button in the navigation bar, I will receive a prompt saying that I must be a logged in user to user to take advantage of this wonderful feature. 
