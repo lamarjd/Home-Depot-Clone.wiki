@@ -13,6 +13,10 @@
 
 ![IMG-2395](https://user-images.githubusercontent.com/98356168/203186769-505a6a5b-b9a4-4ae0-a402-57c4bd6c07bf.jpg)
 
+## Wish List
+![image](https://user-images.githubusercontent.com/98356168/203379276-3f5ffbf4-5b04-434b-b3e5-8a29f3d55e76.png)
+
+
 
 
 
