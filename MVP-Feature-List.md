@@ -14,4 +14,12 @@ Gnome Depot is an E-Commerce site designed for construction projects and repairs
 * Logged in users can "purchase" those items.
 
 
-# 3. 
+# 3. Cart 
+* Logged in users can view the items they've added to their cart
+* The Total price (with sales tax) will be calculated and updated based on qty of items and individual prices.
+* Items can be removed from the cart as needed.
+
+#4. WishList
+* Logged in users can add items to a wishlist for purchase at a later time.
+* Only logged in / registered user wishlists will persist
+* Logged in users can add items from their wishlist to the cart, or remove them from the wishlist.
