@@ -34,3 +34,6 @@ Gnome Depot is an E-Commerce site designed for construction projects and repairs
 * All items will have a review associated with them.
 * Logged in / registered users can review items in the store.
 
+#7. Order History
+* As a logged in user, I can view previous orders I have purchased
+
